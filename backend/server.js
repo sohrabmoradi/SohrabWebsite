@@ -11,7 +11,7 @@ app.use(bodyParser.json());
 
 // Allow frontend access (local + deployed)
 app.use(cors({
-  origin: ["http://localhost:3000", "https://personal-website-frontend-980616278291.northamerica-northeast1.run.app"] // replace with deployed frontend URL
+  origin: ["http://localhost:3000", "https://mywebsite-frontend-980616278291.northamerica-northeast1.run.app"] // replace with deployed frontend URL
 }));
 
 const supabaseUrl = process.env.SUPABASE_URL;

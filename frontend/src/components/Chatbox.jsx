@@ -2,10 +2,10 @@ import React, { useState } from "react";
 
 // Use localhost for local testing; replace with Cloud Run URL for deployed
 const LOCAL_BACKEND = "http://localhost:5000";
-const DEPLOYED_BACKEND = "https://mywebsite-backend-980616278291.northamerica-northeast1.run.app";
+const BACKEND_URL = "https://mywebsite-backend-980616278291.northamerica-northeast1.run.app";
 
 // Toggle this for local testing vs deployed
-const BACKEND_URL = LOCAL_BACKEND;
+//const BACKEND_URL = LOCAL_BACKEND;
 
 const Chatbox = () => {
   const [name, setName] = useState("");
