@@ -11,7 +11,7 @@ app.use(bodyParser.json());
 
 // Allow frontend access (local + deployed)
 app.use(cors({
-  origin: ["http://localhost:3000", "https://your-frontend-cloudrun-url"] // replace with deployed frontend URL
+  origin: ["http://localhost:3000", "https://personal-website-frontend-980616278291.northamerica-northeast1.run.app"] // replace with deployed frontend URL
 }));
 
 const supabaseUrl = process.env.SUPABASE_URL;
@@ -57,4 +57,4 @@ app.get("/api/users", async (req, res) => {
 });
 
 const PORT = process.env.PORT || 8080;
-app.listen(PORT, () => console.log(`🚀 Server running on port ${PORT}`));
+app.listen(PORT, '0.0.0.0', () => console.log(`🚀 Server running on port ${PORT}`));
