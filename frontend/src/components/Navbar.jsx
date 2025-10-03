@@ -1,14 +1,20 @@
 import React from "react";
-import { Link } from "react-router-dom";
 
 const Navbar = () => {
+  const scrollToSection = (id) => {
+    const element = document.getElementById(id);
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <nav
       style={{
-        position: "fixed",     // fixed at top
+        position: "fixed",
         top: 0,
         left: 0,
-        width: "100%",         // full width
+        width: "100%",
         height: "60px",
         display: "flex",
         alignItems: "center",
@@ -20,10 +26,27 @@ const Navbar = () => {
         zIndex: 1000,
       }}
     >
-      <Link to="/" style={{ color: "#fff", textDecoration: "none" }}>Home</Link>
-      <Link to="/about" style={{ color: "#fff", textDecoration: "none" }}>About</Link>
-      <Link to="/contact" style={{ color: "#fff", textDecoration: "none" }}>Contact</Link>
-      <a href="/resume.pdf" target="_blank" style={{ color: "#fff", textDecoration: "none" }}>Resume</a>
+      <button
+        onClick={() => scrollToSection("home")}
+        style={{ color: "#fff", textDecoration: "none", background: "none", border: "none", cursor: "pointer" }}
+      >
+        Home
+      </button>
+      <button
+        onClick={() => scrollToSection("about")}
+        style={{ color: "#fff", textDecoration: "none", background: "none", border: "none", cursor: "pointer" }}
+      >
+        About
+      </button>
+      <button
+        onClick={() => scrollToSection("contact")}
+        style={{ color: "#fff", textDecoration: "none", background: "none", border: "none", cursor: "pointer" }}
+      >
+        Contact
+      </button>
+      <a href="/SohrabResume.pdf" target="_blank" rel="noreferrer" style={{ color: "#fff", textDecoration: "none" }}>
+        Resume
+      </a>
     </nav>
   );
 };

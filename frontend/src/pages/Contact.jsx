@@ -5,8 +5,7 @@ const Contact = () => (
     style={{
       padding: "2rem",
       maxWidth: "800px",
-      margin: 0,            // remove auto-centering
-      textAlign: "left",    // align text left
+      textAlign: "center",    // align text center
       position: "absolute", // place it explicitly
       top: 0,               // move to top
       left: 0               // move to left
